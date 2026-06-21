@@ -1,0 +1,7 @@
+h1 {
+    font-family: 'Pacifico';
+}
+/* Mengubah warna teks placeholder untuk semua input */
+::placeholder {
+  color: #ffffff; 
+  opacity: 1; }
